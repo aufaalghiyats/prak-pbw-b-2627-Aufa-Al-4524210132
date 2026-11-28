@@ -20,16 +20,16 @@ Project ini merupakan aplikasi sederhana untuk mengelola data mahasiswa mengguna
 ## Screenshot
 
 ### 1. Halaman Data Mahasiswa
-![Halaman Data Mahasiswa](screenshots/data-mahasiswa.png)
+![image alt]()
 
 ### 2. Form Tambah Mahasiswa
-![Form Tambah Mahasiswa](screenshots/tambah-mahasiswa.png)
+![image alt]()
 
 ### 3. Form Edit Mahasiswa
-![Form Edit Mahasiswa](screenshots/edit-mahasiswa.png)
+![image alt]()
 
 ### 4. Proses Hapus Mahasiswa
-![Proses Hapus Mahasiswa](screenshots/hapus-mahasiswa.png)
+![image alt]()
 
 ## Kesimpulan
 Melalui tugas ini, CRUD Mahasiswa berhasil dibuat menggunakan CodeIgniter 4. Fitur tambah, tampil, edit, hapus, dan validasi input telah berhasil dijalankan.
